@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3D Creative Interior Designer - Pratiksha Chevle</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      margin: 1rem 0;
+      text-align: center;
+    }
+    nav button {
+      margin: 0 0.5rem;
+      padding: 0.5rem 1rem;
+      border: none;
+      background: #eee;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    nav button.active {
+      background: #0077cc;
+      color: white;
+    }
+    section {
+      max-width: 800px;
+      margin: 1rem auto;
+      background: white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>3D Creative Interior Designer</h1>
+    <p>Owner: Pratiksha Chevle | 4 Years Industry Experience | Pune</p>
+  </header>
+
+  <nav>
+    <button id="homeBtn" class="active" onclick="showSection('home')">Home</button>
+    <button id="aboutBtn" onclick="showSection('about')">About</button>
+    <button id="servicesBtn" onclick="showSection('services')">Services</button>
+    <button id="contactBtn" onclick="showSection('contact')">Contact</button>
+  </nav>
+
+  <section id="home" class="content-section">
+    <h2>Welcome to 3D Creative Interior Designer</h2>
+    <p>We specialize in innovative and creative interior design solutions in Pune. With 4 years of experience, Pratiksha Chevle leads the team to transform your spaces into beautiful, functional environments.</p>
+  </section>
+
+  <section id="about" class="content-section" style="display:none;">
+    <h2>About Pratiksha Chevle</h2>
+    <p>Pratiksha has 4 years of industry experience in interior design, focusing on 3D creative solutions that bring your vision to life.</p>
+  </section>
+
+  <section id="services" class="content-section" style="display:none;">
+    <h2>Our Services</h2>
+    <ul>
+      <li>3D Interior Design Concepts</li>
+      <li>Space Planning & Layout</li>
+      <li>Residential & Commercial Interiors</li>
+      <li>Furniture & Decor Selection</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="content-section" style="display:none;">
+    <h2>Contact Us</h2>
+    <p>Email: pratiksha.chevle@example.com</p>
+    <p>Phone: +91 12345 67890</p>
+    <p>Location: Pune, Maharashtra, India</p>
+  </section>
+
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('.content-section');
+      sections.forEach(s => s.style.display = 'none');
+      document.getElementById(sectionId).style.display = 'block';
+
+      const buttons = document.querySelectorAll('nav button');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      document.getElementById(sectionId + 'Btn').classList.add('active');
+    }
+  </script>
+</body>
+</html>
